@@ -1,0 +1,65 @@
+/* Importing Poppins font from Google Fonts */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #1e1e2f;
+  color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  background-color: #2c2c3e;
+  padding: 40px 50px;
+  border-radius: 16px;
+  max-width: 700px;
+  width: 90%;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5em;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+h2, h3 {
+  color: #ccccff;
+  margin-top: 30px;
+}
+
+p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  color: #d0d0e0;
+}
+
+.learn-link {
+  color: #00aaff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.learn-link:hover {
+  color: #66e0ff;
+  text-decoration: underline;
+}
+
+#click-text {
+  margin-top: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #ffa07a;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+#click-text:hover {
+  transform: scale(1.05);
+  text-shadow: 0 0 8px #ffa07a;
+}
